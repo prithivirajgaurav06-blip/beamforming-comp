@@ -1,0 +1,7 @@
+deepmimo
+numpy
+scipy
+matplotlib
+pandas
+scikit-learn
+jupyter
